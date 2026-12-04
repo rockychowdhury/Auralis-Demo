@@ -1,0 +1,64 @@
+.hero {
+  position: relative;
+}
+
+.swiper {
+  --swiper-navigation-color: #fff;
+  --swiper-pagination-color: var(--color-accent);
+  --swiper-navigation-size: 28px;
+}
+
+.slide {
+  position: relative;
+  min-height: 85vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 42, 102, 0.88) 0%,
+    rgba(8, 42, 102, 0.55) 45%,
+    rgba(8, 42, 102, 0.2) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  color: #fff;
+  padding-block: 4rem;
+}
+
+.content h1,
+.asH1 {
+  color: #fff;
+  font-size: var(--fs-h1);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.05rem;
+  margin-bottom: 1.75rem;
+  max-width: 560px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .slide {
+    min-height: 520px;
+  }
+}

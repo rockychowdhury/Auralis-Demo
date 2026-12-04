@@ -1,0 +1,96 @@
+.section {
+  padding-block: var(--section-gap);
+  background:
+    linear-gradient(135deg, rgba(8, 42, 102, 0.95), rgba(11, 61, 145, 0.92)),
+    url('https://primeuniversity.ac.bd/admin/uploads/sliders/cff5bdcc39bb1a30ffdfe345.jpg')
+      center / cover;
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.copy h2 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.copy p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.75rem;
+  max-width: 560px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 1.5rem;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--color-accent);
+  color: var(--color-dark);
+  flex-shrink: 0;
+}
+
+.row h3 {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.row p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .actions a {
+    width: 100%;
+  }
+}

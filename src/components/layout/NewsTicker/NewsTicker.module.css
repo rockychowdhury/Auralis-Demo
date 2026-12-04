@@ -1,0 +1,73 @@
+.ticker {
+  display: flex;
+  align-items: stretch;
+  background: var(--color-primary);
+  color: #fff;
+  min-height: 42px;
+  overflow: hidden;
+}
+
+.badge {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 1.25rem;
+  background: var(--color-accent);
+  color: var(--color-dark);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.trackWrap {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.track {
+  display: flex;
+  gap: 2.5rem;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+  padding-inline: 1.5rem;
+}
+
+.trackWrap:hover .track {
+  animation-play-state: paused;
+}
+
+.item {
+  white-space: nowrap;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.item:hover {
+  color: var(--color-accent);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 1rem;
+    padding-block: 0.5rem;
+  }
+
+  .trackWrap {
+    overflow-x: auto;
+  }
+}

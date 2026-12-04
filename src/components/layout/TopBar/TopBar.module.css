@@ -1,0 +1,54 @@
+.topBar {
+  background: var(--color-primary-dark);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.8125rem;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 40px;
+  padding-block: 0.4rem;
+}
+
+.left,
+.right,
+.links,
+.social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.left a,
+.links a,
+.social a {
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.left a:hover,
+.links a:hover,
+.social a:hover {
+  color: var(--color-accent);
+}
+
+.sep {
+  margin-inline: 0.35rem;
+  opacity: 0.5;
+}
+
+.social span {
+  opacity: 0.8;
+}
+
+@media (max-width: 767px) {
+  .topBar {
+    display: none;
+  }
+}

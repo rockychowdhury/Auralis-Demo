@@ -1,0 +1,82 @@
+.drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.25rem 2rem;
+  overflow-y: auto;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.logo {
+  height: 44px;
+  width: auto;
+}
+
+.close {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  color: var(--color-text);
+  border-radius: 50%;
+  background: var(--color-bg-soft);
+}
+
+.nav ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-weight: 600;
+  text-align: left;
+}
+
+.item svg {
+  transition: transform 0.2s ease;
+}
+
+.rotated {
+  transform: rotate(180deg);
+}
+
+.sub {
+  padding: 0.5rem 0 0.75rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sub a {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.sub a:hover {
+  color: var(--color-primary);
+}
+
+.cta {
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+
+.cta a {
+  width: 100%;
+}

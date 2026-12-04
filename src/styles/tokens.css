@@ -1,0 +1,33 @@
+:root {
+  /* Brand */
+  --color-primary: #0b3d91;
+  --color-primary-dark: #082a66;
+  --color-accent: #f5a623;
+  --color-accent-dark: #d98b0a;
+
+  /* Neutrals */
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-bg: #ffffff;
+  --color-bg-soft: #f4f7fb;
+  --color-border: #e5e7eb;
+  --color-dark: #0a1f44;
+
+  /* Type */
+  --font-body: 'Poppins', system-ui, sans-serif;
+  --font-heading: 'Poppins', system-ui, sans-serif;
+  --fs-h1: clamp(2rem, 4vw, 3.5rem);
+  --fs-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  /* Layout */
+  --container-max: 1200px;
+  --section-gap: 96px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-card: 0 8px 24px rgba(10, 31, 68, 0.08);
+  --shadow-hover: 0 14px 32px rgba(10, 31, 68, 0.16);
+}
