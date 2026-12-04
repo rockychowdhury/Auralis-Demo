@@ -1,3 +1,4 @@
+import AuralisWidget from '@/components/common/AuralisWidget';
 import Modal from '@/components/common/Modal';
 import TopBar from './TopBar';
 import Header from './Header';
@@ -31,6 +32,7 @@ export default function Layout({ children }) {
         phase. Some features may not work as expected or might have errors. If you encounter any
         issues, please report them to the IT department.
       </Modal>
+      <AuralisWidget />
     </>
   );
 }
