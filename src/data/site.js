@@ -1,7 +1,7 @@
 export const site = {
   name: 'Prime University',
   logoHeader: 'https://primeuniversity.ac.bd/admin/uploads/logos/header_41e5165d7e2de7fa.png',
-  logoFooter: 'https://primeuniversity.ac.bd/admin/uploads/logos/header_41e5165d7e2de7fa.png',
+  logoFooter: 'https://primeuniversity.ac.bd/admin/uploads/logos/footer_adb4fb2c43c6879a.png',
   phone: '01969-955566',
   phoneHref: 'tel:01969955566',
   email: 'info@primeuniversity.ac.bd',
